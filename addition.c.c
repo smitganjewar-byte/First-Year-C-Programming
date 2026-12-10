@@ -9,7 +9,7 @@ int main()
 	
 	sum = a + b;
 	
-	printf("sum = %d\n", sum);
+	printf("The sum is = %d\n", sum);
 	
 	return 0;
 }
